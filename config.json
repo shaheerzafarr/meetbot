@@ -1,0 +1,32 @@
+{
+    "email": "your NU ID",
+    "password": "Your password",
+    "schedule": {
+        "Monday": [
+            {
+                "time": "20:24",
+                "link": "https://meet.google.com/zux-qxzm-mmb"
+            }
+        ],
+        "Tuesday": [
+            {
+                "time": "20:28",
+                "link": "https://meet.google.com/btc-azfs-wov"
+            }
+        ],
+        "Wednesday": [
+            {
+                "time": "13:22",
+                "link": "https://meet.google.com/xve-mpnp-dgk"
+            },
+            {
+                "time": "13:22",
+                "link": "https://meet.google.com/jiq-fzio-xcu"
+            }
+        ],
+        "Thursday": [],
+        "Friday": [],
+        "Saturday": [],
+        "Sunday": []
+    }
+}
